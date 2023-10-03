@@ -21,11 +21,11 @@ These can easily be replaced (preferably with a text app like Notepad++). Mainly
 # Player Variables
 These are important as it helps the system function the way it needs to be. Its recommended to not remove any of these. Unless you know what you're doing.
 
-- `isDown` - **If the player is downed**
-- `beingRevived` - **If the downed player is being revived**
-- `revivee` - **The name of the player being revived**
-- `lastLocation` - **The players last location, this is used for if players fall into a death trigger or on the objective**
-- `downExpireTimer` - **The amount of time a player has left while they are downed before they die**
-- `reviveTimer` - **The amount of time the reviver has left to revive the downed teammate**
-- `killer` - **The killer, this is only saved when the player is downed and is for the Kill block when the downed timer runs out**
-- `spectatingIndex` - **The index in an array that thats part of the Spectator system. The array is Sorted with the players team with the Value Rank making the player at the start (to ensure the player spectating themself when they first are downed**
+- `isDown` - **If the player is downed** - `Boolean: True/False`
+- `beingRevived` - **If the downed player is being revived** - `Boolean: True/False`
+- `revivee` - **The name of the player being revived** - `Reference: Player`
+- `lastLocation` - **The players last location, this is used for if players fall into a death trigger or on the objective** - `Vector: Location`
+- `downExpireTimer` - **The amount of time a player has left while they are downed before they die** - `Number: Float`
+- `reviveTimer` - **The amount of time the reviver has left to revive the downed teammate** - `Number: Float`
+- `killer` - **The killer, this is only saved when the player is downed and is for the Kill block when the downed timer runs out** - `Reference: Player`
+- `spectatingIndex` - **The index in an array that thats part of the Spectator system. The array is Sorted with the players team with the Value Rank making the player at the start (to ensure the player spectating themself when they first are downed** - `Number: Integer`
